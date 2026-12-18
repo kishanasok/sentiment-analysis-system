@@ -40,6 +40,20 @@ A machine learning project that classifies text into three sentiment categories:
 
 3. Open the local Flask URL in your browser.
 
+## Screenshots
+
+### Main Website
+![Main Website](screenshots/home.png)
+
+### Positive Sentiment
+![Positive Prediction](screenshots/positive.png)
+
+### Negative Sentiment
+![Negative Prediction](screenshots/negative.png)
+
+### Neutral Sentiment
+![Neutral Prediction](screenshots/neutral.png)
+
 ## Sentiment Categories
 - Positive
 - Negative
